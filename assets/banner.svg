@@ -1,0 +1,46 @@
+<svg width="1600" height="420" viewBox="0 0 1600 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07131F" />
+      <stop offset="0.55" stop-color="#0A2238" />
+      <stop offset="1" stop-color="#12304D" />
+    </linearGradient>
+    <linearGradient id="line" x1="240" y1="268" x2="1400" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6EE7FF" />
+      <stop offset="1" stop-color="#F8C66A" />
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1600" height="420" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="20" stdDeviation="28" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="420" rx="32" fill="url(#bg)" />
+
+  <g opacity="0.2">
+    <circle cx="1320" cy="92" r="160" fill="#59D8FF" />
+    <circle cx="252" cy="336" r="190" fill="#F8C66A" />
+  </g>
+
+  <g opacity="0.18">
+    <path d="M0 330H1600" stroke="#9EDCFF" stroke-width="2" />
+    <path d="M0 260H1600" stroke="#9EDCFF" stroke-width="1" />
+    <path d="M0 190H1600" stroke="#9EDCFF" stroke-width="1" />
+  </g>
+
+  <g filter="url(#shadow)">
+    <path d="M180 285L300 260L390 272L510 210L625 228L735 178L865 190L980 140L1100 162L1210 118L1360 126" stroke="url(#line)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M180 285L300 260L390 272L510 210L625 228L735 178L865 190L980 140L1100 162L1210 118L1360 126V340H180V285Z" fill="url(#line)" opacity="0.12" />
+  </g>
+
+  <g fill="#EAF4FF">
+    <text x="120" y="124" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="30" letter-spacing="5" opacity="0.72">TESLA STOCK ANALYSIS</text>
+    <text x="120" y="196" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="72" font-weight="700">TSLA Stock Analysis</text>
+    <text x="120" y="250" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="28" opacity="0.82">Notebook, modeling, and baseline predictions in a clean Python workflow</text>
+  </g>
+
+  <g transform="translate(1210 72)">
+    <rect x="0" y="0" width="252" height="96" rx="24" fill="rgba(255,255,255,0.10)" stroke="rgba(255,255,255,0.20)" />
+    <text x="28" y="40" fill="#EAF4FF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="22" font-weight="600">Stock • ML • Notebook</text>
+    <text x="28" y="70" fill="#9EDCFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18">data/raw + src + scripts</text>
+  </g>
+</svg>

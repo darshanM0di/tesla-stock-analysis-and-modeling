@@ -1,28 +1,35 @@
-# TSLA Stock Analysis
+<p align="center">
+	<img src="assets/banner.svg" alt="TSLA Stock Analysis banner" width="100%">
+</p>
 
-## Layout
+# TSLA Stock Analysis & Modeling
+
+Tesla stock analysis notebook and lightweight Python project for cleaning data, exploring price behavior, and training baseline models.
+
+## Highlights
+
+- Jupyter notebook for analysis and modeling
+- Reusable Python code in `src/`
+- Raw data stored in `data/raw/`
+- Simple training script in `scripts/`
+
+## Project Layout
 
 - `TSLA_analysis.ipynb` - main notebook
 - `data/raw/TSLA_Stock.csv` - input data
 - `src/` - reusable Python code
-- `scripts/` - small runnable scripts
+- `scripts/` - runnable scripts
 
-## Setup
+## Quick Start
 
 ```bash
 python -m venv .venv
 .\.venv\Scripts\activate
 pip install -r requirements.txt
-```
-
-## Run
-
-```bash
 jupyter notebook TSLA_analysis.ipynb
 ```
 
-## Reproducibility
-- For strict reproducibility, consider creating a pinned `requirements.txt` (e.g., `pandas==1.5.3`). Ask me to pin versions or produce an environment `pip freeze` output.
+## Notes
 
-## Contact
-If you'd like help pinning versions, adding a Dockerfile, or converting the notebook into a script, tell me which option you prefer.
+- The notebook reads the CSV from `data/raw/TSLA_Stock.csv`.
+- Model artifacts are saved to `models/` when you run the training flow.
